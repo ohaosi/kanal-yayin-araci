@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanal Yayin Araci – Channel Publishing Tool</title>
+<meta name="description" content="A private, single-operator tool that uploads the operator's own original videos to the operator's own YouTube channels through the official YouTube Data API.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./">Kanal Yayin Araci</a><nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></nav></div></header>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Channel Publishing Tool</p>
+    <h1>Uploads our own original videos to our own YouTube channels.</h1>
+    <p class="lead">Kanal Yayin Araci is a private, internal desktop tool. It is used by one operator to publish original, self-produced educational videos to YouTube channels that the same operator owns and manages. It is not offered to the public and has no other users.</p>
+  </section>
+
+  <section class="grid">
+    <div class="card"><h2>What it does</h2><p>Uploads finished video files with their title, description, tags and thumbnail, and schedules the publish time. All uploads use the official <strong>YouTube Data API v3</strong> (<code>videos.insert</code>, <code>thumbnails.set</code>).</p></div>
+    <div class="card"><h2>Whose channels</h2><p>Only channels owned by the operator. Each channel is authorized once by the operator through Google's own sign-in screen (OAuth 2.0). The tool checks the channel ID before every upload so a video never goes to the wrong channel.</p></div>
+    <div class="card"><h2>What it does not do</h2><p>No viewing or editing of other people's channels, no comments, no subscriptions, no analytics scraping, no browser automation of YouTube Studio, and no collection of data about viewers.</p></div>
+  </section>
+
+  <section class="flow">
+    <h2>How it works</h2>
+    <ol>
+      <li>The operator produces an original video on the local computer.</li>
+      <li>The operator reviews and approves the video.</li>
+      <li>The tool uploads it to the operator's channel as private or scheduled, using the operator's own OAuth authorization.</li>
+      <li>YouTube publishes it at the scheduled time.</li>
+    </ol>
+  </section>
+
+  <section class="note">
+    <p>Content rules followed on every channel: original scripts and visuals, no reused third-party footage, accurate titles and thumbnails, "not made for kids" setting, and disclosure of AI voice-over in the description. Use of YouTube API Services is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">Kanal Yayin Araci · Contact: <a href="mailto:osmsvn00@gmail.com">osmsvn00@gmail.com</a> · <a href="privacy.html">Privacy Policy</a></div></footer>
+</body>
+</html>
